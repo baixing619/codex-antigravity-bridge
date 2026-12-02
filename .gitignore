@@ -1,0 +1,8 @@
+/.test-state/
+/node_modules/
+*.sqlite*
+*.db
+*.jsonl
+*.log
+*.zip
+.env*
